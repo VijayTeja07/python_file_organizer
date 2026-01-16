@@ -34,5 +34,3 @@ How to run:
 
 3\. Check organized folder
 
-
-
